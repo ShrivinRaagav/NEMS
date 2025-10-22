@@ -72,16 +72,6 @@ A comprehensive full-stack web application for managing neighborhood community e
 
 4. The frontend will start on `http://localhost:3000`
 
-## Default User Accounts
-
-The application comes with pre-configured user accounts for testing:
-
-| Username  | Password     | Role               |
-|-----------|--------------|-------------------|
-| admin     | admin123     | Administrator     |
-| manager   | manager123   | Community Manager |
-| organizer | organizer123 | Event Organizer   |
-| resident  | resident123  | Resident          |
 
 ## API Endpoints
 
